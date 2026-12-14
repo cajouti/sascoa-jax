@@ -1,5 +1,6 @@
 package com.sasx.sascoa_jax.model;
 
+import com.fasterxml.jackson.annotation.JsonProperty;
 import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.mapping.Document;
 import org.springframework.data.mongodb.core.mapping.Field;
@@ -16,15 +17,19 @@ public class VeiculoOS {
     private String os;
 
     @Field("status_atual")
+    @JsonProperty("status_atual")
     private String statusAtual;
 
     @Field("status_real")
+    @JsonProperty("status_real")
     private String statusReal;
 
     @Field("descricao_resumida")
+    @JsonProperty("descricao_resumida")
     private String descricaoResumida;
 
     @Field("valor_total")
+    @JsonProperty("valor_total")
     private Double valorTotal;
 
     private Map<String, Object> proprietario;
@@ -32,6 +37,7 @@ public class VeiculoOS {
     private Map<String, Object> pecas;
 
     @Field("historico_manutencoes")
+    @JsonProperty("historico_manutencoes")
     private List<Map<String, Object>> historicoManutencoes = new ArrayList<>();
 
     // Getters e Setters
